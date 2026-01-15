@@ -1,0 +1,229 @@
+* {
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: #fff7ed;
+}
+
+.header {
+  background-color: #fde68a;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.header h1 {
+  color: #78350f;
+  font-size: 36px;
+}
+
+.header p {
+  font-size: 18px;
+}
+
+.menu {
+  background-color: #fed7aa;
+  text-align: center;
+  padding: 10px;
+}
+
+.menu a {
+  margin: 0 12px;
+  text-decoration: none;
+  color: #7c2d12;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.menu a:hover {
+  background-color: #7c2d12;
+  color: white;
+  padding: 7px;
+  border-radius: 10px;
+}
+
+.banner img {
+  width: 100%;
+  height: 420px;
+  object-fit: cover;
+  object-position: center;
+}
+
+.banner {
+  position: relative;
+}
+
+.box {
+  position: absolute;
+  bottom: 40px;
+  right: 40px;
+  background-color: rgba(255, 255, 255, 0.9);
+  padding: 20px;
+  max-width: 420px;
+  border-radius: 10px;
+}
+
+.box1 {
+  position: absolute;
+  bottom: 40px;
+  left: 40px;
+  background-color: rgba(255, 255, 255, 0.9);
+  padding: 20px;
+  max-width: 420px;
+  border-radius: 10px;
+}
+
+.card {
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.card h2 {
+  font-size: 28px;
+  color: #92400e;
+  margin-bottom: 30px;
+}
+
+.doctor-list {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.items {
+  background-color: #ffffff;
+  width: 230px;
+  padding: 30px;
+  text-align: center;
+  border-radius: 14px;
+  transition: 0.3s;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08);
+}
+
+.items:hover {
+  transform: translateY(-20px);
+  background-color: #fffbeb;
+}
+
+.items b {
+  color: #78350f;
+  margin-bottom: 6px;
+}
+
+.items p {
+  color: #92400e;
+}
+
+.commit {
+  text-align: center;
+  padding: 50px 20px;
+}
+
+.commit h2 {
+  color: #92400e;
+  margin-bottom: 30px;
+}
+
+.commit ul {
+  list-style: none;
+}
+
+.commit li::before {
+  content: "✔ ";
+}
+
+.commit li {
+  margin-bottom: 10px;
+}
+
+.footer {
+  background-color: #78350f;
+  color: #fff7ed;
+  text-align: center;
+  padding: 30px;
+}
+
+.footer p {
+  margin-bottom: 10px;
+}
+
+.items1 {
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.items1 h2 {
+  color: #92400e;
+  margin-bottom: 30px;
+}
+
+.items1 li {
+  list-style: none;
+  margin-top: 20px;
+}
+
+.items-highlight {
+  background-color: #fffbeb;
+  text-align: center;
+  padding: 50px 20px;
+}
+
+.items-highlight h2 {
+  color: #92400e;
+  margin-bottom: 30px;
+}
+
+.doctor {
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.doctor h2 {
+  color: #92400e;
+  margin-bottom: 30px;
+}
+
+.doctor-items {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+
+.doctor-card img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 12px;
+}
+
+.doctor-card {
+  background-color: #ffffff;
+  width: 260px;
+  padding: 20px;
+  text-align: center;
+  border-radius: 14px;
+  transition: 0.3s;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08);
+}
+
+.doctor-card:hover {
+  transform: translateY(-12px);
+  background-color: #fffbeb;
+}
+
+.doctor-card h3 {
+  color: #78350f;
+  margin-bottom: 6px;
+}
+
+.doctor-card p:first-child {
+  color: #92400e;
+}
+
+.doctor-card p:nth-of-type(2) {
+  color: #555;
+  margin-top: 10px;
+}
